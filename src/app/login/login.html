@@ -1,0 +1,35 @@
+ <!-- Clickable navigation links -->
+    <div class="links mt-3 text-center">
+      <a [routerLink]="['/login']" class="link">Login</a> |
+      <a [routerLink]="['/shop','guest']" class="link">Products</a> |
+      <a [routerLink]="['/not-found']" class="link">Not Found</a>
+    </div>
+
+    <div class="login-page">
+
+  <div class="login-card">
+    <h2>Shop Store</h2>
+    <h3>Login to continue</h3>
+
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Username"
+      [(ngModel)]="username"
+    >
+
+    <input
+      type="password"
+      class="form-control"
+      placeholder="Password"
+      [(ngModel)]="password"
+    >
+
+    <button class="btn-login" (click)="login()">
+      Login
+    </button>
+
+   
+  </div>
+
+</div>

@@ -1,0 +1,114 @@
+/* Page layout */
+.shop-page {
+  min-height: calc(100vh - 100px); /* header+footer approx 100px */
+  padding: 30px 20px;
+  background: #f5efe6;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Welcome section */
+.welcome-box h1 {
+  color: #4a2e24;
+  font-weight: 600;
+}
+
+.welcome-box span {
+  color: #6b4f3f;
+}
+
+.welcome-box p {
+  color: #7a7a7a;
+}
+
+/* Gradient button */
+.btn-gradient {
+  background: linear-gradient(135deg, #6b4f3f, #4a2e24);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+/* Add product form */
+.form-card {
+  max-width: 420px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(107, 79, 63, 0.2);
+  border: none;
+}
+
+.form-card h4 {
+  color: #4a2e24;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #d6b8a9;
+  background: #faf7f4;
+}
+
+.form-control:focus {
+  border-color: #6b4f3f;
+  box-shadow: none;
+  background: #ffffff;
+}
+
+/* Save button */
+.btn-primary {
+  background: #6b4f3f;
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-primary:hover {
+  background: #4a2e24;
+}
+
+/* Product card */
+.product-card {
+  border-radius: 18px;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(107, 79, 63, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Product title */
+.card-title {
+  color: #4a2e24;
+  font-weight: 600;
+}
+
+/* Price badge */
+.price-badge {
+  display: inline-block;
+  background: #d6b8a9;
+  color: #4a2e24;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* Delete button */
+.btn-outline-danger {
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* Empty / loading text */
+.text-muted,
+.text-center {
+  color: #7a7a7a;
+}

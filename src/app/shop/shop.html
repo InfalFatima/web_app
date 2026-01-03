@@ -1,0 +1,100 @@
+<div class="shop-page container py-5">
+
+  <div class="welcome-box text-center mb-5">
+    <h1>
+      Welcome, <span>{{ user }}</span>
+    </h1>
+    <p class="text-muted">
+      Manage your products easily
+    </p>
+  </div>
+
+  <p *ngIf="loading" class="text-center">
+    Loading products...
+  </p>
+
+  <p *ngIf="errorMsg" class="text-center text-danger">
+    {{ errorMsg }}
+  </p>
+
+  <div class="text-center mb-4">
+    <button
+      class="btn btn-gradient px-4 py-2"
+      (click)="showForm = !showForm"
+    >
+      {{ showForm ? '✖ Close' : '➕ Add Product' }}
+    </button>
+  </div>
+
+  <div
+    *ngIf="showForm"
+    class="card form-card mx-auto mb-5"
+  >
+    <div class="card-body">
+
+      <h4 class="mb-3 text-center">
+        Add New Product
+      </h4>
+
+      <input
+        class="form-control mb-3"
+        [(ngModel)]="newProduct.name"
+        placeholder="Product Name"
+      >
+
+      <input
+        class="form-control mb-4"
+        type="number"
+        [(ngModel)]="newProduct.price"
+        placeholder="Price"
+      >
+
+      <button
+        class="btn btn-primary w-100"
+        (click)="addProduct()"
+      >
+        Save Product
+      </button>
+
+    </div>
+  </div>
+
+  <div
+    class="row g-4"
+    *ngIf="!loading && products.length > 0"
+  >
+    <div
+      *ngFor="let p of products"
+      class="col-md-4"
+    >
+      <div class="card product-card h-100">
+        <div class="card-body text-center">
+
+          <h5 class="card-title">
+            {{ p.title }}
+          </h5>
+
+          <span class="price-badge">
+            $ {{ p.price }}
+          </span>
+
+          <button
+            class="btn btn-outline-danger btn-sm mt-3"
+            (click)="deleteProduct(p.id)"
+          >
+            Delete
+          </button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p
+    *ngIf="!loading && products.length === 0"
+    class="text-center"
+  >
+    No products available.
+  </p>
+
+</div>

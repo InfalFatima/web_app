@@ -1,0 +1,23 @@
+/* 1. HTML aur body 100% height */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. App wrapper ko flex column */
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Full viewport height */
+}
+
+/* 3. Header & Footer fixed height aur flex-shrink */
+app-header, app-footer {
+  flex-shrink: 0; /* fixed height, scroll se move na ho */
+}
+
+/* 4. Router outlet ko flex-grow */
+router-outlet ~ * {
+  flex: 1; /* baaki space fill kare main content */
+}
